@@ -1,4 +1,13 @@
-# reFrame – the ePaper camera
+# r3frame
+
+> **r3frame is a fork of [reFrame](https://github.com/kaloyaan/reframe) by [Kaloyan Kolev](https://kaloyankolev.com).**
+> All credit for the original camera design, hardware, software and documentation goes to Kaloyan and the reFrame contributors (see [Credits](#credits)).
+> This fork is an independent project, not affiliated with or endorsed by reFrame. The reFrame name, logo, domain and branding belong to the original project.
+> Original code remains under the [Apache License 2.0](LICENSE) and hardware files under [CC BY 4.0](hardware/LICENSE.md).
+
+---
+
+## reFrame – the ePaper camera
 
 <img src="docs/images/reframe-hero.jpg" alt="reFrame ePaper camera in hand" width="720" />
 
@@ -110,6 +119,8 @@ The build guide and documentation are provided for reuse with attribution where 
 The reFrame name, logo, domain, and branding are reserved.
 
 ## Credits
+
+r3frame is based on [kaloyaan/reframe](https://github.com/kaloyaan/reframe). Original credits:
 
 reFrame is made by [Kaloyan Kolev](https://kaloyankolev.com) with help from lots of friends and family. It started as a thesis prototype at Yale under the name eink.cam.
 
